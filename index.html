@@ -5,6 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Our Family — Free books, apps &amp; resources</title>
 <meta name="description" content="Our Family — free Islamic ebooks, apps, and resources, made by Towfiqul Islam. Our Days, Our Reader, Our Boighar, Our Islamic Archive, and Our Ebook Maker.">
+<meta property="og:title" content="Our Family — Free books, apps &amp; resources">
+<meta property="og:description" content="Our Family — free Islamic ebooks, apps, and resources, made by Towfiqul Islam. Our Days, Our Reader, Our Boighar, Our Islamic Archive, and Our Ebook Maker.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mdtowfiqul.github.io/our-family/">
+<meta property="og:image" content="https://mdtowfiqul.github.io/our-family/assets/our-reader-icon.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Our Family — Free books, apps &amp; resources">
+<meta name="twitter:description" content="Our Family — free Islamic ebooks, apps, and resources, made by Towfiqul Islam. Our Days, Our Reader, Our Boighar, Our Islamic Archive, and Our Ebook Maker.">
+<link rel="icon" href="assets/our-reader-icon.png" type="image/png">
 <script src="https://cdn.tailwindcss.com"></script>
 <script>if (window.tailwind) tailwind.config = { darkMode: "class" };</script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
@@ -15,7 +24,7 @@
   :root {
     --page: #f7f4ee; --card: #fdfbf7; --raised: #efe9df;
     --line: rgba(31, 27, 22, .09);
-    --ink: #1f1b16; --ink2: #5e554a; --ink3: #7b7266;
+    --ink: #1f1b16; --ink2: #5e554a; --ink3: #6f665a;
     --acc: #f59e0b;
   }
   .dark {
@@ -89,6 +98,9 @@
   .msg-bot { background: var(--raised); color: var(--ink); }
   .msg-card { border: 1px solid var(--line); border-radius: 12px; padding: 8px 12px; margin-top: 4px; }
   :focus-visible { outline: 2px solid var(--acc); outline-offset: 2px; border-radius: 4px; }
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; animation: none !important; }
+  }
 </style>
 </head>
 <body>
@@ -97,11 +109,17 @@
 
   <!-- Top bar -->
   <header class="flex items-center justify-between py-4">
-    <button id="drawerOpen" class="p-1" aria-label="Menu"><span class="ua" data-ua="menu" aria-hidden="true"></span></button>
+    <button id="drawerOpen" class="p-1" aria-label="Menu" aria-expanded="false" aria-controls="drawer"><span class="ua" data-ua="menu" aria-hidden="true"></span></button>
     <a href="#" class="flex items-center gap-2 font-semibold text-lg flex-1 ml-2">
       <svg class="lantern acc-text" aria-hidden="true"><use href="#ic-lantern"/></svg>
       <span data-bn="আমাদের পরিবার" data-en="Our Family">Our Family</span>
     </a>
+    <nav class="hidden md:flex items-center gap-1 text-sm font-medium" aria-label="Sections">
+      <a href="#projects" class="px-3 py-2 rounded-lg hover:bg-[var(--raised)]"><span data-bn="প্রজেক্ট" data-en="Projects">Projects</span></a>
+      <a href="#community" class="px-3 py-2 rounded-lg hover:bg-[var(--raised)]"><span data-bn="কমিউনিটি" data-en="Community">Community</span></a>
+      <a href="#developer" class="px-3 py-2 rounded-lg hover:bg-[var(--raised)]"><span data-bn="ডেভেলপার" data-en="Developer">Developer</span></a>
+      <a href="#mission" class="px-3 py-2 rounded-lg hover:bg-[var(--raised)]"><span data-bn="আমাদের উদ্দেশ্য" data-en="Mission">Mission</span></a>
+    </nav>
     <button id="langBtn" class="btn btn-quiet btn-sm">BN</button>
   </header>
 
@@ -141,7 +159,7 @@
           <span data-bn="একটি পরিবার" data-en="One family">One family</span><br>
           <span class="acc-text" data-bn="বিনামূল্যের বই, অ্যাপ ও রিসোর্স" data-en="Free books, apps &amp; resources">Free books, apps &amp; resources</span>
         </h1>
-        <p class="text-lg mt-4 sub max-w-xl" data-bn="আমরা যা বানাই সব বিনামূল্যে, সবার জন্য — ইসলামিক ইবুক, কাপলদের অ্যাপ, আর স্ক্যান করা বই থেকে পরিষ্কার ইবুক বানানোর টুল। কোনো পেওয়াল নেই, অ্যাকাউন্ট নেই, শর্ত নেই।" data-en="Everything we make is free, for everyone — Islamic ebooks, a couples app, and tools that turn scanned books into clean ebooks. No paywalls, no accounts, no catch.">Everything we make is free, for everyone — Islamic ebooks, a couples app, and tools that turn scanned books into clean ebooks. No paywalls, no accounts, no catch.</p>
+        <p class="text-lg mt-4 sub max-w-xl" data-bn="আমরা যা বানাই সব বিনামূল্যে ব্যবহার করা যায় — ইসলামিক ইবুক, কাপলদের অ্যাপ, আর স্ক্যান করা বই থেকে পরিষ্কার ইবুক বানানোর টুল। কিছু অ্যাপে ঐচ্ছিক প্রিমিয়াম আছে।" data-en="Everything we make is free to use — Islamic ebooks, a couples app, and tools that turn scanned books into clean ebooks. Some apps offer an optional premium.">Everything we make is free to use — Islamic ebooks, a couples app, and tools that turn scanned books into clean ebooks. Some apps offer an optional premium.</p>
         <div class="flex flex-wrap gap-2 mt-6">
           <a href="#projects" class="btn btn-accent" data-bn="প্রজেক্টগুলো দেখুন" data-en="Explore the projects">Explore the projects</a>
           <a href="https://youtu.be/Bh20hlXjrIQ" target="_blank" rel="noopener" class="btn btn-quiet" style="background:transparent;color:#f5efe4;border-color:rgba(245,239,228,.25)"><span class="ua" data-ua="playPause" aria-hidden="true"></span><span data-bn="ট্রেইলার দেখুন" data-en="Watch the trailer">Watch the trailer</span></a>
@@ -158,22 +176,18 @@
   </section>
 
   <!-- Stats -->
-  <section class="grid grid-cols-4 gap-2 sm:gap-3 mt-6 text-center">
+  <section class="grid grid-cols-3 gap-2 sm:gap-3 mt-6 text-center">
     <div class="card p-3">
       <p class="text-xl sm:text-2xl font-medium tabular-nums"><span data-bn="৫" data-en="5">5</span></p>
       <p class="text-xs font-medium mt-1" style="color:var(--ink3)" data-bn="প্রজেক্ট" data-en="Projects">Projects</p>
     </div>
     <div class="card p-3">
-      <p class="text-xl sm:text-2xl font-medium tabular-nums acc-text"><span data-bn="৪৭৯+" data-en="479+">479+</span></p>
+      <p class="text-xl sm:text-2xl font-medium tabular-nums"><span id="statBooks" data-bn="৪৭৪+" data-en="474+">474+</span></p>
       <p class="text-xs font-medium mt-1" style="color:var(--ink3)" data-bn="বিনামূল্যের ইবুক" data-en="Free ebooks">Free ebooks</p>
     </div>
     <div class="card p-3">
-      <p class="text-xl sm:text-2xl font-medium tabular-nums"><span data-bn="৪২+" data-en="42+">42+</span></p>
+      <p class="text-xl sm:text-2xl font-medium tabular-nums"><span id="statResources" data-bn="৪২+" data-en="42+">42+</span></p>
       <p class="text-xs font-medium mt-1" style="color:var(--ink3)" data-bn="রিসোর্স" data-en="Resources">Resources</p>
-    </div>
-    <div class="card p-3">
-      <p class="text-xl sm:text-2xl font-medium tabular-nums"><span data-bn="১০০%" data-en="100%">100%</span></p>
-      <p class="text-xs font-medium mt-1" style="color:var(--ink3)" data-bn="বিনামূল্যে" data-en="Free">Free</p>
     </div>
   </section>
 
@@ -193,7 +207,7 @@
         </div>
         <div class="p-5">
           <h3 class="serif text-xl font-medium">Our Days</h3>
-          <p class="text-sm mt-1" data-bn="কাপলদের জন্য ব্যক্তিগত দিন গোনার অ্যাপ — গুরুত্বপূর্ণ দিনগুলো একসাথে গুনুন, এনক্রিপ্টেড ক্লাউড ব্যাকআপসহ।" data-en="A private day counter for couples — count the days that matter, together, with encrypted cloud backup.">A private day counter for couples — count the days that matter, together, with encrypted cloud backup.</p>
+          <p class="text-sm mt-1" data-bn="কাপলদের জন্য ব্যক্তিগত দিন গোনার অ্যাপ — গুরুত্বপূর্ণ দিনগুলো একসাথে গুনুন, ক্লাউড ব্যাকআপসহ।" data-en="A private day counter for couples — count the days that matter, together, with cloud backup.">A private day counter for couples — count the days that matter, together, with cloud backup.</p>
           <div class="flex flex-wrap items-center gap-2 mt-4">
             <span class="ml-auto flex flex-wrap gap-2">
               <a href="https://play.google.com/store/apps/details?id=ourdays.app" target="_blank" rel="noopener" class="btn btn-neutral btn-sm" data-bn="Google Play" data-en="Google Play">Google Play</a>
@@ -229,14 +243,14 @@
           <div class="cover">
             <span class="ua" data-ua="book" aria-hidden="true"></span>
             <p class="cover-name">Our Boighar</p>
-            <p class="cover-tag">479+ books</p>
+            <p class="cover-tag" id="boigharCoverTag">474+ books</p>
           </div>
         </div>
         <div class="p-5">
           <h3 class="serif text-xl font-medium">Our Boighar</h3>
           <p class="text-sm mt-1" data-bn="ইসলামিক ইবুকের বিনামূল্যের লাইব্রেরি — অনলাইনে পড়ুন বা EPUB ডাউনলোড করুন।" data-en="A free library of Islamic ebooks — read online or download EPUBs.">A free library of Islamic ebooks — read online or download EPUBs.</p>
           <div class="flex flex-wrap items-center gap-2 mt-4">
-            <span class="meta" data-bn="লাইভ • ৪৭৯+ বই" data-en="Live • 479+ books">Live • 479+ books</span>
+            <span class="meta" id="boigharMeta" data-bn="লাইভ • ৪৭৪+ বই" data-en="Live • 474+ books">Live • 474+ books</span>
             <a href="https://mdtowfiqul.github.io/our-boighar/" target="_blank" rel="noopener" class="btn btn-neutral btn-sm ml-auto" data-bn="লাইব্রেরি দেখুন" data-en="Visit the library">Visit the library</a>
           </div>
         </div>
@@ -247,7 +261,7 @@
           <div class="cover">
             <span class="ua" data-ua="archive" aria-hidden="true"></span>
             <p class="cover-name">Our Islamic Archive</p>
-            <p class="cover-tag">42+ resources</p>
+            <p class="cover-tag" id="archiveCoverTag">42+ resources</p>
             <p class="cover-chips"><span>Books</span><span>Lectures</span><span>Courses</span></p>
           </div>
         </div>
@@ -255,7 +269,7 @@
           <h3 class="serif text-xl font-medium">Our Islamic Archive</h3>
           <p class="text-sm mt-1" data-bn="ইসলামিক রিসোর্স এক জায়গায় — বই, লেকচার আরও অনেক কিছু।" data-en="Islamic resources collected in one place — books, lectures, and more.">Islamic resources collected in one place — books, lectures, and more.</p>
           <div class="flex flex-wrap items-center gap-2 mt-4">
-            <span class="meta" data-bn="লাইভ • ৪২+ রিসোর্স" data-en="Live • 42+ resources">Live • 42+ resources</span>
+            <span class="meta" id="archiveMeta" data-bn="লাইভ • ৪২+ রিসোর্স" data-en="Live • 42+ resources">Live • 42+ resources</span>
             <a href="https://mdtowfiqul.github.io/our-islamic-archive/" target="_blank" rel="noopener" class="btn btn-neutral btn-sm ml-auto" data-bn="রিসোর্স দেখুন" data-en="Browse resources">Browse resources</a>
           </div>
         </div>
@@ -374,6 +388,9 @@
     document.querySelectorAll('[data-bn-ph]').forEach(function (el) {
       el.placeholder = (lang === 'bn') ? el.getAttribute('data-bn-ph') : el.getAttribute('data-en-ph');
     });
+    document.querySelectorAll('[data-bn-aria]').forEach(function (el) {
+      el.setAttribute('aria-label', (lang === 'bn') ? el.getAttribute('data-bn-aria') : el.getAttribute('data-en-aria'));
+    });
     document.documentElement.lang = lang;
     document.getElementById('langBtn').textContent = (lang === 'bn') ? 'EN' : 'BN';
     try { localStorage.setItem('oem-lang', lang); } catch (e) {}
@@ -382,11 +399,16 @@
   /* Drawer menu + day/night + colour themes. */
   var drawer = document.getElementById('drawer');
   var backdrop = document.getElementById('drawerBackdrop');
-  function openDrawer() { drawer.classList.remove('drawer-closed'); backdrop.classList.remove('drawer-closed'); }
-  function closeDrawer() { drawer.classList.add('drawer-closed'); backdrop.classList.add('drawer-closed'); }
-  document.getElementById('drawerOpen').addEventListener('click', openDrawer);
-  document.getElementById('drawerClose').addEventListener('click', closeDrawer);
+  var drawerOpenBtn = document.getElementById('drawerOpen');
+  var drawerCloseBtn = document.getElementById('drawerClose');
+  function openDrawer() { drawer.classList.remove('drawer-closed'); backdrop.classList.remove('drawer-closed'); drawerOpenBtn.setAttribute('aria-expanded', 'true'); drawerCloseBtn.focus(); }
+  function closeDrawer() { drawer.classList.add('drawer-closed'); backdrop.classList.add('drawer-closed'); drawerOpenBtn.setAttribute('aria-expanded', 'false'); }
+  drawerOpenBtn.addEventListener('click', openDrawer);
+  drawerCloseBtn.addEventListener('click', closeDrawer);
   backdrop.addEventListener('click', closeDrawer);
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && !drawer.classList.contains('drawer-closed')) { closeDrawer(); drawerOpenBtn.focus(); }
+  });
   document.querySelectorAll('.drawer-link').forEach(function (a) { a.addEventListener('click', closeDrawer); });
   var themeToggle = document.getElementById('themeToggle');
   var themeLabel = document.getElementById('themeToggleLabel');
@@ -433,13 +455,17 @@
     var saved = localStorage.getItem('oem-lang');
     if (saved === 'bn') applyLang('bn');
   } catch (e) {}
-  /* useanimations icons (useanimations.com, MIT): one size, play on hover, click replays. */
+  /* useanimations icons (useanimations.com, MIT): one size, play on hover, click replays.
+     With reduced motion, mount the icons but skip the hover/click playback so the
+     static first frame shows. */
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   function mountIcons() {
     if (!window.lottie) return;
     document.querySelectorAll('[data-ua]').forEach(function (el) {
       var name = el.getAttribute('data-ua');
       try {
         var anim = lottie.loadAnimation({ container: el, renderer: 'svg', loop: false, autoplay: false, path: 'assets/icons/' + name + '.json' });
+        if (reduceMotion) return;
         var host = el.closest('button, a') || el;
         host.addEventListener('mouseenter', function () { anim.setDirection(1); anim.play(); });
         host.addEventListener('mouseleave', function () { anim.stop(); });
@@ -448,10 +474,40 @@
     });
   }
   mountIcons();
+  /* Stats from data: book/resource counts generated from books.json and
+     resources.json at page load (same-origin relative paths). The numbers in
+     the HTML stay as the fallback if a fetch fails. data-bn/data-en are
+     updated too, so a later language toggle keeps the generated numbers. */
+  function bnDigits(s) { return String(s).replace(/[0-9]/g, function (d) { return '০১২৩৪৫৬৭৮৯'[+d]; }); }
+  function setCountText(el, en, bn) {
+    if (!el) return;
+    el.setAttribute('data-en', en);
+    el.setAttribute('data-bn', bn);
+    el.textContent = document.documentElement.lang === 'bn' ? bn : en;
+  }
+  function loadStats() {
+    fetch('books.json').then(function (r) { return r.json(); }).then(function (j) {
+      if (!Array.isArray(j)) return;
+      var n = j.length;
+      setCountText(document.getElementById('statBooks'), n + '+', bnDigits(n + '+'));
+      var tag = document.getElementById('boigharCoverTag');
+      if (tag) tag.textContent = n + '+ books';
+      setCountText(document.getElementById('boigharMeta'), 'Live • ' + n + '+ books', 'লাইভ • ' + bnDigits(n + '+') + ' বই');
+    }).catch(function () {});
+    fetch('resources.json').then(function (r) { return r.json(); }).then(function (j) {
+      if (!Array.isArray(j)) return;
+      var n = j.length;
+      setCountText(document.getElementById('statResources'), n + '+', bnDigits(n + '+'));
+      var tag = document.getElementById('archiveCoverTag');
+      if (tag) tag.textContent = n + '+ resources';
+      setCountText(document.getElementById('archiveMeta'), 'Live • ' + n + '+ resources', 'লাইভ • ' + bnDigits(n + '+') + ' রিসোর্স');
+    }).catch(function () {});
+  }
+  loadStats();
 </script>
 <!-- Our Guide bot: floating lantern + chat panel (rule-based, no API keys) -->
 <button id="guideFab" class="fixed bottom-5 right-5 z-40 w-14 h-14 rounded-full acc-bg flex items-center justify-center" style="box-shadow:0 8px 24px rgba(0,0,0,.18)" aria-label="Our Guide"><svg class="lantern lantern-lg" style="color:#1f1b16" aria-hidden="true"><use href="#ic-lantern"/></svg></button>
-<div id="guideTip" class="hidden fixed bottom-24 right-5 z-40 max-w-[240px] rounded-xl px-4 py-3 text-sm font-medium" style="background:var(--card);border:1px solid var(--line);box-shadow:0 8px 24px rgba(0,0,0,.08)" data-bn="আস-সালামু আলাইকুম! বই বা টুল খুঁজছেন?" data-en="As-salamu alaykum! Looking for a book or tool?">As-salamu alaykum! Looking for a book or tool?</div>
+<div id="guideTip" class="hidden fixed bottom-24 right-5 z-40 max-w-[240px] rounded-xl px-4 py-3 text-sm font-medium" style="background:var(--card);border:1px solid var(--line);box-shadow:0 8px 24px rgba(0,0,0,.08)"><button id="guideTipClose" type="button" class="float-right ml-2 -mr-1 px-1 text-base leading-none" style="color:var(--ink3)" aria-label="Dismiss" data-bn-aria="বন্ধ করুন" data-en-aria="Dismiss">×</button><span data-bn="আস-সালামু আলাইকুম! বই বা টুল খুঁজছেন?" data-en="As-salamu alaykum! Looking for a book or tool?">As-salamu alaykum! Looking for a book or tool?</span></div>
 <section id="guidePanel" class="hidden fixed bottom-24 right-4 z-50 w-[92vw] max-w-sm rounded-2xl overflow-hidden" style="background:var(--card);border:1px solid var(--line);box-shadow:0 8px 24px rgba(0,0,0,.12)">
   <header class="guide-head px-4 py-3 flex items-center gap-3" style="background:#20180f;color:#f5efe4;border-bottom:2px solid var(--acc)">
     <span class="ua" data-ua="messageCircle" aria-hidden="true"></span>
@@ -469,7 +525,7 @@
     <button class="chip guide-chip" data-mode="today"><span class="ua" data-ua="star" aria-hidden="true"></span><span data-bn="আজকের পড়া" data-en="Today's Reading">Today's Reading</span></button>
   </div>
   <div class="px-3 pb-2 pt-1 flex gap-2" style="background:var(--card)">
-    <input id="guideInput" type="text" class="flex-1 min-w-0 rounded-lg px-3 py-2 text-sm" style="background:var(--raised);border:1px solid var(--line);color:var(--ink)" data-en-ph="Search" data-bn-ph="খুঁজুন" placeholder="Search">
+    <input id="guideInput" type="text" aria-label="Search" class="flex-1 min-w-0 rounded-lg px-3 py-2 text-sm" style="background:var(--raised);border:1px solid var(--line);color:var(--ink)" data-en-ph="Search" data-bn-ph="খুঁজুন" placeholder="Search">
     <button id="guideSend" class="btn btn-accent btn-sm" data-bn="পাঠান" data-en="Send">Send</button>
   </div>
   <p class="px-3 pb-3 text-xs" style="background:var(--card);color:var(--ink3)" data-bn="আমি Our Family-র বই আর টুল খুঁজতে সাহায্য করি। ধর্মীয় ফতোয়ার জন্য দয়া করে যোগ্য আলেমের কাছে যান।" data-en="I help you navigate Our Family's books and tools. For specific religious rulings (fatwas), please consult qualified scholars.">I help you navigate Our Family's books and tools. For specific religious rulings (fatwas), please consult qualified scholars.</p>
@@ -579,7 +635,9 @@
     input.value = '';
     addMsg(esc(q), 'user');
     think(function () {
-      if (q.indexOf('?') !== -1 && mode !== 'book' && mode !== 'archive') { addMsg(t('fatwa'), 'bot'); return; }
+      var rulingWords = ['fatwa', 'ruling', 'haram', 'halal', 'permissible', 'allowed', 'forbidden', 'fiqh', 'shariah', 'sharia', 'wajib', 'sunnah', 'makruh', 'is it allowed', 'is it haram', 'is it halal', 'ফতোয়া', 'ফতওয়া', 'হারাম', 'হালাল', 'জায়েজ', 'নাজায়েজ', 'ফিকহ', 'শরিয়ত', 'ওয়াজিব', 'সুন্নত', 'মাকরুহ', 'ফরজ'];
+      var isRuling = rulingWords.some(function (w) { return norm(q).indexOf(w) !== -1; });
+      if (isRuling && mode !== 'book' && mode !== 'archive') { addMsg(t('fatwa'), 'bot'); return; }
       if (mode === 'archive') answerArchive(q);
       else if (mode === 'maker') answerMaker(q);
       else answerBook(q);
@@ -612,6 +670,10 @@
   }
   fab.addEventListener('click', function () { panel.classList.contains('hidden') ? openPanel() : panel.classList.add('hidden'); });
   document.getElementById('guideClose').addEventListener('click', function () { panel.classList.add('hidden'); });
+  document.getElementById('guideTipClose').addEventListener('click', function () {
+    tip.classList.add('hidden');
+    try { localStorage.setItem('of-guide-seen', '1'); } catch (e) {}
+  });
   try {
     if (!localStorage.getItem('of-guide-seen')) {
       setTimeout(function () { if (panel.classList.contains('hidden')) tip.classList.remove('hidden'); }, 1500);
