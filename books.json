@@ -219,6 +219,17 @@
   "cover": "/our-boighar/img/cover-al-bidayah-wan-nihayah-vol-6.jpg",
   "url": "/our-boighar/books/al-bidayah-wan-nihayah-vol-6/"
 },{
+  "title": "আল বিদায়া ওয়ান নিহায়া সপ্তম খণ্ড",
+  "title_en": "Al-Bidayah wan-Nihayah Vol 7",
+  "author": "ইবনে কাসীর আদ-দামেশকী (র)",
+  "creator": "ইসলামিক ফাউন্ডেশন বাংলাদেশ",
+  "category": "History",
+  "categories": ["History","Seerah"],
+  "alphabet": "আ",
+  "language": "bn",
+  "cover": "/our-boighar/img/cover-al-bidayah-wan-nihayah-vol-7.jpg",
+  "url": "/our-boighar/books/al-bidayah-wan-nihayah-vol-7/"
+},{
   "title": "আল-ফিকহুল আকবার বঙ্গানুবাদ ও ব্যাক্ষা",
   "title_en": "Al-Fiqhul Akbar Bonganubad O Bekkha",
   "author": "ড. খোন্দকার আব্দুল্লাহ জাহাঙ্গীর (রহ.)",
@@ -505,6 +516,17 @@
   "cover": "/our-boighar/img/cover-alor-pather-jatri.jpg",
   "url": "/our-boighar/books/alor-pather-jatri/"
 },{
+  "title": "আমাদের দাওয়াত, আমাদের আক্বীদা ও ফিতনাহ হতে মুক্তির উপায়",
+  "title_en": "Our Dawah, Our Creed, and the Way Out of Fitnah",
+  "author": "শাইখ মুক্ববিল ইবনে হাদী আল ওয়াদি'য়ী",
+  "creator": "মাকতাবাতুস সুন্নাহ",
+  "category": "Dawah",
+  "categories": ["Dawah","Aqeedah"],
+  "alphabet": "আ",
+  "language": "bn",
+  "cover": "/our-boighar/img/cover-amader-dawat-amader-aqeedah-o-fitnah-hote-muktir-upay.jpg",
+  "url": "/our-boighar/books/amader-dawat-amader-aqeedah-o-fitnah-hote-muktir-upay/"
+},{
   "title": "আমাদের জাতি সত্ত্বার বিকাশ ধারা",
   "title_en": "Amader Jati Shottar Bikash Dhara",
   "author": "মোহাম্মদ আব্দুল মান্নান",
@@ -604,6 +626,17 @@
   "cover": "/our-boighar/img/cover-answer-to-an-enemy-of-islam.jpg",
   "url": "/our-boighar/books/answer-to-an-enemy-of-islam/"
 },{
+  "title": "আক্বীদা আত তাওহীদ বিষয়ে ১০০ প্রশ্নোত্তর",
+  "title_en": "100 Questions and Answers on the Creed of Tawhid",
+  "author": "শাইখ আবদুল আযীয ইবনে মুহাম্মাদ আশ্-শা'লান",
+  "creator": "মাকতাবাতুস সুন্নাহ",
+  "category": "Aqeedah",
+  "categories": ["Aqeedah","Islamic Q&A"],
+  "alphabet": "আ",
+  "language": "bn",
+  "cover": "/our-boighar/img/cover-aqeedah-at-tawhid-100-proshnottor.jpg",
+  "url": "/our-boighar/books/aqeedah-at-tawhid-100-proshnottor/"
+},{
   "title": "আক্বীদাতুত তাওহীদ",
   "title_en": "Aqeedatut Tawheed",
   "author": "আব্দুর রহমান নাসির আস-সাদী (রাহিমাহুল্লাহ)",
@@ -647,6 +680,17 @@
   "language": "bn",
   "cover": "/our-boighar/img/cover-arab-konnar-artonad.jpg",
   "url": "/our-boighar/books/arab-konnar-artonad/"
+},{
+  "title": "আরবের গোত্র ও ব্যক্তিত্ব",
+  "title_en": "Arab Tribes and Personalities",
+  "author": "আব্দুল্লাহ ইয়াছিন শরীফী",
+  "creator": "সীরাহ পড়ি",
+  "category": "Seerah",
+  "categories": ["Seerah","History"],
+  "alphabet": "আ",
+  "language": "bn",
+  "cover": "/our-boighar/img/cover-arober-gotro-o-byaktitto.jpg",
+  "url": "/our-boighar/books/arober-gotro-o-byaktitto/"
 },{
   "title": "Arousing the Intellects with an explanation of Umdatul-Ahkaam (the book of Janaa'iz)",
   "title_en": "Arousing the Intellects with an explanation of Umdatul-Ahkaam (the book of Janaa'iz)",
@@ -1120,6 +1164,17 @@
   "language": "bn",
   "cover": "/our-boighar/img/cover-dawate-deen-o-tar-kormopontha.jpg",
   "url": "/our-boighar/books/dawate-deen-o-tar-kormopontha/"
+},{
+  "title": "দাওয়াতের বৈশিষ্ট্যসমূহ",
+  "title_en": "Characteristics of Dawah",
+  "author": "ইমাম, মুহাদ্দিস মুকবিল বিন হাদী আল-ওয়াদেয়ী",
+  "creator": "মাকতাবাতুস সুন্নাহ",
+  "category": "Dawah",
+  "categories": ["Dawah"],
+  "alphabet": "দ",
+  "language": "bn",
+  "cover": "/our-boighar/img/cover-dawater-boishishtoshomuho.jpg",
+  "url": "/our-boighar/books/dawater-boishishtoshomuho/"
 },{
   "title": "Dealing with Worries and Stress",
   "title_en": "Dealing with Worries and Stress",
@@ -1813,6 +1868,17 @@
   "language": "bn",
   "cover": "/our-boighar/img/cover-iman-durbolotar-alamot-karon-o-chikitsa.jpg",
   "url": "/our-boighar/books/iman-durbolotar-alamot-karon-o-chikitsa/"
+},{
+  "title": "ঈমানদীপ্ত দাস্তান (সমগ্র)",
+  "title_en": "Imandipta Dastan (Complete)",
+  "author": "এনায়েতুল্লাহ আলতামাশ",
+  "creator": "Islamic EPUB & Mobi Creator Team",
+  "category": "History",
+  "categories": ["History"],
+  "alphabet": "ঈ",
+  "language": "bn",
+  "cover": "/our-boighar/img/cover-imandipta-dastan-samagra.jpg",
+  "url": "/our-boighar/books/imandipta-dastan-samagra/"
 },{
   "title": "ঈমানের মৌলিক নীতিমালা সংক্রান্ত মণিমুক্তা",
   "title_en": "Imaner Moulik Nitimala Monimukta",
@@ -2661,6 +2727,17 @@
   "cover": "/our-boighar/img/cover-makkar-poth.jpg",
   "url": "/our-boighar/books/makkar-poth/"
 },{
+  "title": "মক্কার পাওয়ার পলিটিক্স",
+  "title_en": "The Power Politics of Makkah",
+  "author": "সীরাহ পড়ি টিম",
+  "creator": "সীরাহ পড়ি",
+  "category": "Seerah",
+  "categories": ["Seerah","History"],
+  "alphabet": "ম",
+  "language": "bn",
+  "cover": "/our-boighar/img/cover-makkar-power-politics.jpg",
+  "url": "/our-boighar/books/makkar-power-politics/"
+},{
   "title": "মানহাজ: কর্মপদ্ধতি",
   "title_en": "Manhaj Kormopoddhoti",
   "author": "ড. ছলিহ ইবনে ফাওযান আল-ফাওযান",
@@ -2891,6 +2968,17 @@
   "language": "en",
   "cover": "/our-boighar/img/cover-muharram-and-aashooraa.jpg",
   "url": "/our-boighar/books/muharram-and-aashooraa/"
+},{
+  "title": "মুজতাহিদ নন এমন মুসলিম সম্পর্কিত উসূলি ও ফিকহি নীতিমালা",
+  "title_en": "Usuli and Fiqhi Principles Concerning the Non-Mujtahid Muslim",
+  "author": "ডক্টর সাদ ইবনে নাসির ইবনে আব্দুল আযিয আশ-শাসরী",
+  "creator": "মাকতাবাতুস সুন্নাহ",
+  "category": "Fiqh",
+  "categories": ["Fiqh"],
+  "alphabet": "ম",
+  "language": "bn",
+  "cover": "/our-boighar/img/cover-mujtahid-noy-emon-muslim-somporkito-usuli-o-fiqhi-nitimala.jpg",
+  "url": "/our-boighar/books/mujtahid-noy-emon-muslim-somporkito-usuli-o-fiqhi-nitimala/"
 },{
   "title": "মুখতাসারুল ফাওয়ায়েদ",
   "title_en": "Mukhtasarul Fawaid",
@@ -3200,6 +3288,17 @@
   "cover": "/our-boighar/img/cover-nirbachito-hadis-vol-1-5.jpg",
   "url": "/our-boighar/books/nirbachito-hadis-vol-1-5/"
 },{
+  "title": "নবজাতকের ১০০০ নাম",
+  "title_en": "1000 Names for the Newborn",
+  "author": "আব্দুল্লাহ ইয়াছিন শরীফী",
+  "creator": "সীরাহ পড়ি",
+  "category": "Family",
+  "categories": ["Family"],
+  "alphabet": "ন",
+  "language": "bn",
+  "cover": "/our-boighar/img/cover-nobojatoker-1000-nam.jpg",
+  "url": "/our-boighar/books/nobojatoker-1000-nam/"
+},{
   "title": "Now You are a Mother",
   "title_en": "Now You are a Mother",
   "author": "Du'aa Ra'oof Shaheen",
@@ -3474,6 +3573,17 @@
   "language": "bn",
   "cover": "/our-boighar/img/cover-quran-o-sunnaher-drishtikone-swapno-o-tar-bekkha.jpg",
   "url": "/our-boighar/books/quran-o-sunnaher-drishtikone-swapno-o-tar-bekkha/"
+},{
+  "title": "কুরআন অধ্যয়নের মূলনীতি",
+  "title_en": "Principles of Studying the Quran",
+  "author": "সাইয়েদ আবুল হাসান আলী নদভী",
+  "creator": "মোঃ তৌফিকুল ইসলাম",
+  "category": "Qur'an",
+  "categories": ["Qur'an"],
+  "alphabet": "ক",
+  "language": "bn",
+  "cover": "/our-boighar/img/cover-quran-odhyaner-mulniti.jpg",
+  "url": "/our-boighar/books/quran-odhyaner-mulniti/"
 },{
   "title": "কুরআন ভোকাবুলারি",
   "title_en": "Quran Vocabulary",
